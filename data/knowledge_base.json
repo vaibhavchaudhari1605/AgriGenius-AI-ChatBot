@@ -1,0 +1,90 @@
+[
+  {
+    "id": "tomato-ipm-india",
+    "title": "Tomato: integrated pest management field checklist",
+    "source": "Demo synthesis of ICAR / state extension IPM guidance",
+    "url": "https://icar.gov.in/",
+    "region": "India — adapt with local extension advice",
+    "crop": "Tomato",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["tomato", "pest", "whitefly", "fruit borer", "ipm", "disease"],
+    "text": "Scout plants twice a week, recording damaged leaves and fruit. Remove badly infested plant parts, keep weeds and crop residues out of the plot, and avoid unnecessary broad-spectrum sprays that harm beneficial insects. Use locally recommended traps and biological controls only after confirming the pest. Seek district extension confirmation before selecting any registered crop-protection product and follow its label, pre-harvest interval, and protective equipment instructions."
+  },
+  {
+    "id": "tomato-water-management",
+    "title": "Tomato water and disease-risk management",
+    "source": "Demo synthesis of horticulture extension guidance",
+    "url": "https://icar.gov.in/",
+    "region": "India — adapt to local soil and rainfall",
+    "crop": "Tomato",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["tomato", "rain", "irrigation", "blight", "drainage", "mulch"],
+    "text": "Keep moisture even but do not leave tomato roots waterlogged. Inspect drainage before forecast rain, mulch to reduce soil splash, and water near the root zone instead of wetting leaves where practical. After prolonged leaf wetness, scout for spots, wilting, and fruit rot; document symptoms and obtain a local diagnosis before treatment."
+  },
+  {
+    "id": "seasonal-crop-choice",
+    "title": "Choosing a crop for the season: decision checklist",
+    "source": "Demo synthesis of agricultural extension planning guidance",
+    "url": "https://www.agriwelfare.gov.in/",
+    "region": "India",
+    "crop": "General",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["crop selection", "season", "soil", "rabi", "kharif", "market"],
+    "text": "Choose crops only after checking the local sowing window, expected rainfall or irrigation reliability, soil test results, seed availability, labour, crop rotation, and a verified nearby buyer or market. Match water-demanding crops to assured water supply. A soil test should guide nutrient planning; do not infer fertilizer requirements from soil colour alone. Compare at least two crop options with your district horticulture or agriculture office before committing a large area."
+  },
+  {
+    "id": "soil-test-basics",
+    "title": "Soil testing before nutrient decisions",
+    "source": "Soil Health Card programme — general advisory",
+    "url": "https://soilhealth.dac.gov.in/",
+    "region": "India",
+    "crop": "General",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["soil", "soil test", "nutrients", "fertilizer", "ph", "organic matter"],
+    "text": "Collect representative soil samples from a clean zig-zag pattern, avoiding field edges, compost heaps, recently fertilized spots, and water channels. Submit the sample through an approved laboratory or Soil Health Card channel. Use the report's pH, organic carbon, macro- and micronutrient findings together with crop and yield target to develop a locally approved nutrient plan."
+  },
+  {
+    "id": "safe-pesticide-principles",
+    "title": "Crop-protection safety and integrated pest management",
+    "source": "Demo synthesis of FAO / extension safety principles",
+    "url": "https://www.fao.org/plant-production-protection/",
+    "region": "General",
+    "crop": "General",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["pesticide", "spray", "safety", "ipm", "protective equipment"],
+    "text": "Correct identification comes before control. Prefer prevention, monitoring, sanitation, and biological or mechanical controls where suitable. If a regulated product is necessary, use only a product registered for the crop and target in your locality, at the label rate, with required personal protection. Keep people and animals away during application, observe re-entry and harvest intervals, and never reuse chemical containers."
+  },
+  {
+    "id": "mandi-rate-verification",
+    "title": "Verifying mandi prices before sale",
+    "source": "Demo market-data operating procedure",
+    "url": "https://enam.gov.in/",
+    "region": "India",
+    "crop": "General",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["mandi", "market", "price", "rate", "tomato", "sale"],
+    "text": "Treat a price as time- and market-specific. Record the commodity grade, unit, market name, date and time, modal price, arrival volume, and source before comparing offers. Validate a current quote through an authorized mandi, eNAM, Agmarknet, or state-market feed. A historical or demo quote must never be presented as today's rate."
+  },
+  {
+    "id": "hindi-tomato-advice",
+    "title": "टमाटर के लिए खेत निरीक्षण और एकीकृत कीट प्रबंधन",
+    "source": "डेमो: कृषि विस्तार IPM मार्गदर्शन का सार",
+    "url": "https://icar.gov.in/",
+    "region": "भारत — स्थानीय सलाह के अनुसार अनुकूलित करें",
+    "crop": "टमाटर",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["टमाटर", "कीट", "सफेद मक्खी", "फल छेदक", "आईपीएम", "बारिश"],
+    "text": "सप्ताह में दो बार फसल का निरीक्षण करें और पत्तियों तथा फलों में नुकसान दर्ज करें। अधिक प्रभावित भाग हटाएँ, खेत को खरपतवार और फसल अवशेष से साफ रखें, और कीट की पहचान के बिना छिड़काव न करें। स्थानीय कृषि अधिकारी से पहचान की पुष्टि के बाद ही पंजीकृत उत्पाद और लेबल निर्देश का पालन करें।"
+  },
+  {
+    "id": "hindi-market-advice",
+    "title": "आज का मंडी भाव सत्यापित करने की सूची",
+    "source": "डेमो: बाजार-डेटा संचालन प्रक्रिया",
+    "url": "https://enam.gov.in/",
+    "region": "भारत",
+    "crop": "सामान्य",
+    "updated": "2026-12-09 demo corpus",
+    "tags": ["मंडी", "भाव", "कीमत", "टमाटर", "बाजार"],
+    "text": "मंडी भाव बाजार, गुणवत्ता, इकाई और समय के अनुसार बदलता है। बिक्री से पहले बाजार का नाम, फसल की ग्रेड, तारीख, समय, मॉडल कीमत और स्रोत दर्ज करें। आज का भाव केवल अधिकृत मंडी, eNAM, Agmarknet या राज्य बाजार फीड से सत्यापित करें।"
+  }
+]
